@@ -42,7 +42,7 @@ After response SUCCESS, the following traffic will all forward between client an
 
 #### Flowchart
 
-
+![Socks](images/flowchart_socks.png)
 
 ### Wsl WebSocket Protocol
 
@@ -89,7 +89,7 @@ If token auth failed, server will send reject response, and force shutdown the s
 
 #### Flowchart
 
-
+![Websocket](images/flowchart_websocket.png)
 
 ### Appendex
 
